@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign Up | Odin Project</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style css.css" />
+</head>
+<body>
+  <!-- Sidebar with background image -->
+  <aside class="image-sidebar">
+    <div class="logo-strip">
+      <img src="https://cdn.statically.io/gh/TheOdinProject/curriculum/5f37d43908ef92499e95a9b90fc3cc291a95014c/html_css/project-sign-up-form/odin-lined.png" alt="Odin logo" class="logo" />
+      <span class="wordmark">ODIN</span>
+    </div>
+    <div class="photo-credit">
+      Photo by <a href="https://unsplash.com/@jorgebarrios" target="_blank" rel="noopener noreferrer">Jorge Barrios</a> on 
+      <a href="https://unsplash.com/photos/6-rgE3WSEio" target="_blank" rel="noopener noreferrer">Unsplash</a>
+    </div>
+  </aside>
+
+  <!-- Main content -->
+  <main class="content">
+    <section class="intro">
+      <p>
+        This is not a real online service! You know you need something like this
+        to help you realize your deepest dreams. Sign up <em>now</em> to get started.
+      </p>
+      <p>You <em>know</em> you want to.</p>
+    </section>
+
+    <section class="form-card">
+      <h2>Let’s do this!</h2>
+      <form id="signup" novalidate>
+        <div class="fields">
+          <div class="field">
+            <label for="first-name">First Name</label>
+            <input id="first-name" name="first-name" type="text" required />
+            <span class="hint">Required</span>
+          </div>
+
+          <div class="field">
+            <label for="last-name">Last Name</label>
+            <input id="last-name" name="last-name" type="text" required />
+            <span class="hint">Required</span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+            <span class="hint">Use a valid email</span>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" pattern="^[0-9\s\-()+]{7,}$" />
+            <span class="hint">Digits, +, (), - allowed</span>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" minlength="8" required />
+            <span class="hint">Min 8 characters</span>
+          </div>
+
+          <div class="field">
+            <label for="confirm-password">Confirm Password</label>
+            <input id="confirm-password" name="confirm-password" type="password" minlength="8" required />
+            <span class="hint">Re-enter password</span>
+          </div>
+        </div>
+
+        <button class="primary" type="submit">Create Account</button>
+      </form>
+    </section>
+
+    <footer class="site-footer">
+      <p>
+        Background image by <a href="https://unsplash.com/@jorgebarrios" target="_blank" rel="noopener noreferrer">Jorge Barrios</a> on 
+        <a href="https://unsplash.com/photos/6-rgE3WSEio" target="_blank" rel="noopener noreferrer">Unsplash</a>.
+      </p>
+    </footer>
+  </main>
+
+  <!-- JS -->
+  <script src="odin.js"></script>
+</body>
+</html>
